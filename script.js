@@ -114,9 +114,10 @@ if ("IntersectionObserver" in window && sections.length) {
   sections.forEach((section) => activeObserver.observe(section));
 }
 
-/* ---------- Scroll reveal ---------- */
+/* ---------- Scroll reveal (progressive enhancement + safety fallback) ---------- */
 const revealItems = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("js-ready");
   const revealObserver = new IntersectionObserver(
     (entries, observer) => {
       entries.forEach((entry) => {
@@ -125,9 +126,11 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
         observer.unobserve(entry.target);
       });
     },
-    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    { threshold: 0.05, rootMargin: "0px 0px -20px 0px" }
   );
   revealItems.forEach((item) => revealObserver.observe(item));
+  // Safety net: never leave content hidden if the observer misses an element
+  setTimeout(() => revealItems.forEach((item) => item.classList.add("is-visible")), 1500);
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }

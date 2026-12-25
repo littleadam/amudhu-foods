@@ -10,8 +10,8 @@ The site is built around the real competitor: **the daily burden of cooking** at
 
 The differentiator: **home-style food supervised by our mother with 50+ years of cooking experience**, 100% pure veg, affordable, delivered to doorstep.
 
-- ₹99 breakfast combo (10 items), available **throughout the day**
-- Morning batch cooking + safe hot-packing; **dosa and poori cooked fresh to order**
+- ₹99 breakfast combo (**11 items**), available **throughout the day**: small masala dosa, 1 idli, pongal, 1 vada, idiyappam, 1 poori, kuruma (one potato kuruma for both idiyappam and poori), sambar, white chutney, tomato chutney and green chutney
+- Dosa and poori cooked fresh to order; no internal batch-cooking or holding details are shown on the customer site
 - Lunch and dinner on a need basis
 - For companies, homes/families, PGs/hostels, college students and workers
 - Service areas: Singaperumal Koil, MCity, MM Nagar, Oragadam and nearby

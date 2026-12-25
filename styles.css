@@ -240,6 +240,7 @@ button, input, select, textarea { font: inherit; }
 .combo-mini .d5 { background: #cbb18a; } .combo-mini .d6 { background: #7e9a4f; }
 .combo-mini .d7 { background: #c8862f; } .combo-mini .d8 { background: #e4dcc8; }
 .combo-mini .d9 { background: var(--tomato); } .combo-mini .d10 { background: var(--leaf); }
+.combo-mini .d11 { background: #e0a93b; }
 .combo-card-bottom {
   display: flex; align-items: center; justify-content: space-between;
   padding-top: 16px; border-top: 1px dashed var(--line);
@@ -290,7 +291,8 @@ button, input, select, textarea { font: inherit; }
 .combo-group-label { display: inline-flex; align-items: center; gap: 9px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
 .combo-group-label span { color: var(--saffron); }
 .combo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.combo-grid-four { grid-template-columns: repeat(4, 1fr); }
+.combo-grid-four, .combo-grid-plate { grid-template-columns: repeat(4, 1fr); }
+.combo-grid-plate > .combo-tile:last-child { grid-column: span 2; }
 .combo-tile {
   position: relative;
   background: #fffdfa;
@@ -315,6 +317,7 @@ button, input, select, textarea { font: inherit; }
 .t-pongal { --tile-color: #c98f22; --tile-bg: #fcf3e2; }
 .t-vada { --tile-color: #a85f24; --tile-bg: #f9ecdf; }
 .t-idiyappam { --tile-color: #b08b5a; --tile-bg: #f7efe3; }
+.t-poori { --tile-color: #d29422; --tile-bg: #fdf1dc; }
 .t-kuruma { --tile-color: #6f9047; --tile-bg: #eef4e5; }
 .t-sambar { --tile-color: #c07a22; --tile-bg: #fdf1df; }
 .t-white { --tile-color: #a99a7d; --tile-bg: #f7f4ec; }
@@ -584,7 +587,7 @@ button, input, select, textarea { font: inherit; }
 @media (max-width: 1050px) {
   .hero-grid, .companies-grid, .areas-inner, .faq-grid, .quote-grid, .amma-grid { gap: 44px; }
   .primary-nav { gap: 16px; }
-  .combo-grid-four, .who-grid { grid-template-columns: repeat(2, 1fr); }
+  .combo-grid-four, .combo-grid-plate, .who-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 900px) {
@@ -636,7 +639,8 @@ button, input, select, textarea { font: inherit; }
   .badge-a { left: -8px; }
   .badge-b { right: -8px; }
   .price-sticker { width: 62px; height: 62px; font-size: 1.1rem; right: -6px; }
-  .combo-grid, .combo-grid-four, .benefit-grid, .steps-grid, .who-grid, .versus-grid { grid-template-columns: 1fr; }
+  .combo-grid, .combo-grid-four, .combo-grid-plate, .benefit-grid, .steps-grid, .who-grid, .versus-grid { grid-template-columns: 1fr; }
+  .combo-grid-plate > .combo-tile:last-child { grid-column: auto; }
   .versus-card { padding: 26px 22px; }
   .amma-emblem { width: 220px; height: 220px; }
   .amma-emblem strong { font-size: 3.4rem; }
